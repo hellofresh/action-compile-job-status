@@ -12,8 +12,8 @@
   "author": "",
   "license": "Apache-2.0",
   "dependencies": {
-    "@actions/core": "^1.6.0",
-    "@actions/github": "^6.0.0",
+    "@actions/core": "^1.11.1",
+    "@actions/github": "^6.0.1",
     "json2md": "^1.12.0",
     "minimist": "^1.2.6",
     "tablemark": "^3.0.0"
@@ -22,5 +22,8 @@
     "@vercel/ncc": "^0.38.1",
     "eslint": "^8.11.0",
     "eslint-config-google": "^0.14.0"
+  },
+  "overrides": {
+    "undici": "^6.29.1"
   }
 }
